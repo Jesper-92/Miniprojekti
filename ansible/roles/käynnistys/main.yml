@@ -1,0 +1,4 @@
+- ansible.builtin.service:
+    name: caddy
+    state: started
+    
