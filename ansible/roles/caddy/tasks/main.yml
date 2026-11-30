@@ -6,7 +6,7 @@
   loop:
     - index.html
     - style.css
-
+  notify: käynnistys
 
 - name: Copy Caddyfile to server
   copy:
@@ -15,3 +15,4 @@
     owner: antero
     group: antero
     mode: '0644'
+  notify: käynnistys
