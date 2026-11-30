@@ -1,0 +1,17 @@
+- name: Copy website files to server
+  copy:
+    src: "{{item}}"
+    dest: /var/www/tunari.eu/
+    mode: '0644'
+  loop:
+    - index.html
+    - style.css
+
+
+- name: Copy Caddyfile to server
+  copy:
+    src: Caddyfile
+    dest: /etc/caddy/Caddyfile
+    owner: antero
+    group: antero
+    mode: '0644'
