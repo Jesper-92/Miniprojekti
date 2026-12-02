@@ -8,6 +8,12 @@ Hakemistorakenne:
 <img width="1258" height="319" alt="kuva" src="https://github.com/user-attachments/assets/fcb033ae-334a-4d3d-8582-b4ad22a7e911" />
 <br>
 <br>
+hosts.ini määrittää palvelimen jossa tapahtuu muutoksia.
+<br>
+<br>
+<img width="505" height="120" alt="kuva" src="https://github.com/user-attachments/assets/bf4d8ded-9c29-47ac-941f-e003547a61d9" />
+<br>
+<br>
 Rooli caddy kopioi sivuston tiedostot ja caddyfilen palvelimelle ja käynnistää caddyn jos se oli pois päältä. "Copy website files to server" ja "Copy caddyfile to server" myös ilmoittavat handlerille käynnistys jos ne tekevät muutoksia.
 <br>
 <br>
