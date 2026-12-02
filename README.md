@@ -31,3 +31,29 @@ Rooli ufw asentaa ufw:n, sallii SSH-yhteydet portista 22 ja HTTP-yhteydet portis
 <br>
 <br>
 <img width="391" height="424" alt="kuva" src="https://github.com/user-attachments/assets/3c752fe9-492d-4191-b4a7-25927fa46169" />
+<br>
+<br>
+<br>
+Ajetaan playbook kerran
+<img width="1221" height="652" alt="kuva" src="https://github.com/user-attachments/assets/f0a05bc9-d6d1-4c94-bd2a-71005b75141b" />
+<br>
+muutokset tapahtuivat tarkistetaan onko playbook idempotentti ajamalla se toisen kerran
+<br>
+<br>
+<img width="1225" height="616" alt="kuva" src="https://github.com/user-attachments/assets/0584ec14-392a-4ced-bd43-f6452b640bd9" />
+<br>
+<br>
+playbook on idempotentti käydään vielä tarkistamalla palvelimesta että kaikki on niinkuin pitäisi
+<br>
+<br>
+caddy ja ufw menivät päälle
+<br>
+<br>
+<img width="1039" height="621" alt="kuva" src="https://github.com/user-attachments/assets/031c6bcc-4298-49a3-8b3d-18bef16743de" />
+<br>
+<br>
+tiedostot menivät oikeaan paikkaan
+<br>
+<br>
+<img width="1258" height="228" alt="kuva" src="https://github.com/user-attachments/assets/8b60edb9-a084-4259-8040-54323e2fa594" />
+
