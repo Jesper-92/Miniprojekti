@@ -14,7 +14,7 @@ Rooli caddy kopioi sivuston tiedostot ja caddyfilen palvelimelle ja käynnistä�
 <img width="1234" height="471" alt="kuva" src="https://github.com/user-attachments/assets/874d9dce-681f-4cdf-8771-955cfa50ca8e" />
 <br>
 <br>
-Handleri käynnistys käynnistää caddyn uudelleen jos saa ilmoituksen. Tällöin mahdolliset muutokset tulevat heti käyttöön. Uudelleenkäynnistys on toteutettu handlerillä, jotta uudelleenkäynnistytä ei tapahtuisi aina kun playbookki ajetaan.
+Handleri käynnistys käynnistää caddyn uudelleen jos saa ilmoituksen. Tällöin mahdolliset muutokset tulevat heti käyttöön. Uudelleenkäynnistys on toteutettu handlerillä, jotta uudelleenkäynnistystä ei tapahtuisi aina kun playbookki ajetaan.
 <br>
 <br>
 <img width="1255" height="130" alt="kuva" src="https://github.com/user-attachments/assets/955d06d2-87f9-44e1-8953-11bd2a6f5257" />
