@@ -16,3 +16,9 @@
     group: antero
     mode: '0644'
   notify: käynnistys
+
+- name: Enable Caddy
+  service:
+    name: caddy
+    state: started
+    enabled: true
